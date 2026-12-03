@@ -1,0 +1,270 @@
+{
+  "library": [
+    {
+      "id": 1,
+      "title": "The Hitchhiker's Guide to the Galaxy",
+      "author": "Douglas Adams",
+      "genre": "Sci-Fi",
+      "year": 1979,
+      "pages": 193,
+      "rating": 4.8,
+      "read": true
+    },
+    {
+      "id": 2,
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Dystopia",
+      "year": 1949,
+      "pages": 328,
+      "rating": 4.9,
+      "read": true
+    },
+    {
+      "id": 3,
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "genre": "Sci-Fi",
+      "year": 1965,
+      "pages": 412,
+      "rating": 4.7,
+      "read": false
+    },
+    {
+      "id": 4,
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genre": "Classic",
+      "year": 1925,
+      "pages": 180,
+      "rating": 3.9,
+      "read": true
+    },
+    {
+      "id": 5,
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "Classic",
+      "year": 1960,
+      "pages": 281,
+      "rating": 4.8,
+      "read": false
+    },
+    {
+      "id": 6,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "genre": "Fiction",
+      "year": 1988,
+      "pages": 163,
+      "rating": 4.6,
+      "read": true
+    },
+    {
+      "id": 7,
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "genre": "Fantasy",
+      "year": 1997,
+      "pages": 309,
+      "rating": 4.7,
+      "read": true
+    },
+    {
+      "id": 8,
+      "title": "The Lord of the Rings",
+      "author": "J.R.R. Tolkien",
+      "genre": "Fantasy",
+      "year": 1954,
+      "pages": 1178,
+      "rating": 4.9,
+      "read": false
+    },
+    {
+      "id": 9,
+      "title": "Brave New World",
+      "author": "Aldous Huxley",
+      "genre": "Dystopia",
+      "year": 1932,
+      "pages": 311,
+      "rating": 4.5,
+      "read": true
+    },
+    {
+      "id": 10,
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "genre": "Classic",
+      "year": 1951,
+      "pages": 277,
+      "rating": 3.8,
+      "read": false
+    },
+    {
+      "id": 11,
+      "title": "Foundation",
+      "author": "Isaac Asimov",
+      "genre": "Sci-Fi",
+      "year": 1951,
+      "pages": 255,
+      "rating": 4.7,
+      "read": false
+    },
+    {
+      "id": 12,
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "genre": "Non-Fiction",
+      "year": 2011,
+      "pages": 443,
+      "rating": 4.6,
+      "read": true
+    },
+    {
+      "id": 13,
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "genre": "Non-Fiction",
+      "year": 2018,
+      "pages": 320,
+      "rating": 4.8,
+      "read": true
+    },
+    {
+      "id": 14,
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "genre": "Fantasy",
+      "year": 1937,
+      "pages": 310,
+      "rating": 4.7,
+      "read": true
+    },
+    {
+      "id": 15,
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "genre": "Classic",
+      "year": 1813,
+      "pages": 432,
+      "rating": 4.5,
+      "read": false
+    },
+    {
+      "id": 16,
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt",
+      "genre": "Tech",
+      "year": 1999,
+      "pages": 352,
+      "rating": 4.7,
+      "read": true
+    },
+    {
+      "id": 17,
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "genre": "Tech",
+      "year": 2008,
+      "pages": 431,
+      "rating": 4.5,
+      "read": false
+    },
+    {
+      "id": 18,
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "genre": "Non-Fiction",
+      "year": 2016,
+      "pages": 296,
+      "rating": 4.6,
+      "read": true
+    },
+    {
+      "id": 19,
+      "title": "The Martian",
+      "author": "Andy Weir",
+      "genre": "Sci-Fi",
+      "year": 2011,
+      "pages": 369,
+      "rating": 4.7,
+      "read": true
+    },
+    {
+      "id": 20,
+      "title": "Ender's Game",
+      "author": "Orson Scott Card",
+      "genre": "Sci-Fi",
+      "year": 1985,
+      "pages": 226,
+      "rating": 4.8,
+      "read": false
+    },
+    {
+      "id": 21,
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "genre": "Non-Fiction",
+      "year": 2020,
+      "pages": 256,
+      "rating": 4.7,
+      "read": true
+    },
+    {
+      "id": 22,
+      "title": "Fahrenheit 451",
+      "author": "Ray Bradbury",
+      "genre": "Dystopia",
+      "year": 1953,
+      "pages": 249,
+      "rating": 4.4,
+      "read": false
+    },
+    {
+      "id": 23,
+      "title": "The Name of the Wind",
+      "author": "Patrick Rothfuss",
+      "genre": "Fantasy",
+      "year": 2007,
+      "pages": 662,
+      "rating": 4.6,
+      "read": true
+    },
+    {
+      "id": 24,
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "genre": "Non-Fiction",
+      "year": 2011,
+      "pages": 499,
+      "rating": 4.5,
+      "read": false
+    },
+    {
+      "id": 25,
+      "title": "The Girl with the Dragon Tattoo",
+      "author": "Stieg Larsson",
+      "genre": "Thriller",
+      "year": 2005,
+      "pages": 465,
+      "rating": 4.4,
+      "read": true
+    },
+    {
+      "id": 26,
+      "title": "Python Crash Course",
+      "author": "Eric Matthes",
+      "genre": "Tech",
+      "year": 2019,
+      "pages": 544,
+      "rating": 4.7,
+      "read": false
+    }
+  ],
+  "metadata": {
+    "total_books": 26,
+    "created_at": "2026-12-02 22:18",
+    "version": "1.0",
+    "updated_at": "2026-12-02 22:18"
+  }
+}

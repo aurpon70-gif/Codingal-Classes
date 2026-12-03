@@ -1,0 +1,12 @@
+id,title,author,genre,year,pages,rating,read
+8,The Lord of the Rings,J.R.R. Tolkien,Fantasy,1954,1178,4.9,False
+5,To Kill a Mockingbird,Harper Lee,Classic,1960,281,4.8,False
+20,Ender's Game,Orson Scott Card,Sci-Fi,1985,226,4.8,False
+3,Dune,Frank Herbert,Sci-Fi,1965,412,4.7,False
+11,Foundation,Isaac Asimov,Sci-Fi,1951,255,4.7,False
+26,Python Crash Course,Eric Matthes,Tech,2019,544,4.7,False
+15,Pride and Prejudice,Jane Austen,Classic,1813,432,4.5,False
+17,Clean Code,Robert C. Martin,Tech,2008,431,4.5,False
+24,"Thinking, Fast and Slow",Daniel Kahneman,Non-Fiction,2011,499,4.5,False
+22,Fahrenheit 451,Ray Bradbury,Dystopia,1953,249,4.4,False
+10,The Catcher in the Rye,J.D. Salinger,Classic,1951,277,3.8,False

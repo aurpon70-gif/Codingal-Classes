@@ -1,0 +1,27 @@
+id,title,author,genre,year,pages,rating,read
+1,The Hitchhiker's Guide to the Galaxy,Douglas Adams,Sci-Fi,1979,193,4.8,True
+2,1984,George Orwell,Dystopia,1949,328,4.9,True
+3,Dune,Frank Herbert,Sci-Fi,1965,412,4.7,False
+4,The Great Gatsby,F. Scott Fitzgerald,Classic,1925,180,3.9,True
+5,To Kill a Mockingbird,Harper Lee,Classic,1960,281,4.8,False
+6,The Alchemist,Paulo Coelho,Fiction,1988,163,4.6,True
+7,Harry Potter and the Sorcerer's Stone,J.K. Rowling,Fantasy,1997,309,4.7,True
+8,The Lord of the Rings,J.R.R. Tolkien,Fantasy,1954,1178,4.9,False
+9,Brave New World,Aldous Huxley,Dystopia,1932,311,4.5,True
+10,The Catcher in the Rye,J.D. Salinger,Classic,1951,277,3.8,False
+11,Foundation,Isaac Asimov,Sci-Fi,1951,255,4.7,False
+12,Sapiens,Yuval Noah Harari,Non-Fiction,2011,443,4.6,True
+13,Atomic Habits,James Clear,Non-Fiction,2018,320,4.8,True
+14,The Hobbit,J.R.R. Tolkien,Fantasy,1937,310,4.7,True
+15,Pride and Prejudice,Jane Austen,Classic,1813,432,4.5,False
+16,The Pragmatic Programmer,Andrew Hunt,Tech,1999,352,4.7,True
+17,Clean Code,Robert C. Martin,Tech,2008,431,4.5,False
+18,Deep Work,Cal Newport,Non-Fiction,2016,296,4.6,True
+19,The Martian,Andy Weir,Sci-Fi,2011,369,4.7,True
+20,Ender's Game,Orson Scott Card,Sci-Fi,1985,226,4.8,False
+21,The Psychology of Money,Morgan Housel,Non-Fiction,2020,256,4.7,True
+22,Fahrenheit 451,Ray Bradbury,Dystopia,1953,249,4.4,False
+23,The Name of the Wind,Patrick Rothfuss,Fantasy,2007,662,4.6,True
+24,"Thinking, Fast and Slow",Daniel Kahneman,Non-Fiction,2011,499,4.5,False
+25,The Girl with the Dragon Tattoo,Stieg Larsson,Thriller,2005,465,4.4,True
+26,Python Crash Course,Eric Matthes,Tech,2019,544,4.7,False

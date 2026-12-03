@@ -1,0 +1,9 @@
+genre,count,avg_rating,avg_pages,read_count,unread_count
+Classic,4,4.25,292,1,3
+Dystopia,3,4.6,296,2,1
+Fantasy,4,4.72,615,3,1
+Fiction,1,4.6,163,1,0
+Non-Fiction,5,4.64,363,4,1
+Sci-Fi,5,4.74,291,2,3
+Tech,3,4.63,442,1,2
+Thriller,1,4.4,465,1,0
